@@ -9,6 +9,9 @@ import utilities.Logs;
 public class Header extends BasePage {
     private final By inicioSesion = By.xpath("//span[text()='Iniciar sesión']");
     private final By usuarioLogeado = By.xpath("//a//span[@class='hidden-sm-down']");
+    private final By categoriaAccesorio = By.xpath("//li[@id='category-6']//a[@class='dropdown-item']");
+    private final By subCategoriaAccesorio = By.xpath("//li[@id='category-8']//a[@class='dropdown-item dropdown-submenu']");
+    private final By buttonCarrito = By.className("blockcart");
 
     public Header(WebDriver driver) {
         super(driver);
@@ -25,9 +28,23 @@ public class Header extends BasePage {
 
     }
 
-    public void clickInicioSesion(){
+    public void hacerClickInicioSesion(){
         Logs.info("Haciendo click en inicio sesion");
-        find(inicioSesion).click();
+        click(inicioSesion);
 
+    }
+    public void hacerClickCategoria(){
+        Logs.info("Haciendo click en categoria accesorio");
+        click(categoriaAccesorio);
+
+        Logs.info("Haciendo click en sub category home accesorio");
+        click(subCategoriaAccesorio);
+    }
+    public void validarCarrito(){
+        Logs.info("Validando carrito");
+        Assertions.assertAll(
+                ()-> Assertions.assertTrue(isDisplayed(buttonCarrito)),
+                ()-> Assertions.assertFalse(isEnabled(buttonCarrito))
+        );
     }
 }

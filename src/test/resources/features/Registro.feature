@@ -12,7 +12,7 @@ Scenario Outline: Realizar el login - Store
   Then Debería visualizar mi usuario logeado en la pantalla
 
   Examples:
-    | nombre | apellido | email          | contrasena | nacimiento |
-    | Angelo | Santana  | ange@gmail.com | Ang@xf1003 | 10/03/2003 |
+    | nombre | apellido | email            | contrasena | nacimiento |
+    | Angelo | Santana  | angell@gmail.com | Ang@xf1003 | 10/03/2003 |
 
 

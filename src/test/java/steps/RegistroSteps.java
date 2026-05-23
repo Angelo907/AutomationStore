@@ -13,10 +13,6 @@ public class RegistroSteps {
         registroPage = new RegistroPage(world.driver);
 
     }
-    @Given("")
-    public void login() {
-
-    }
 
     @And("Doy click en el link text cree una cuenta aquí")
     public void hacerClickCrearCuenta() {

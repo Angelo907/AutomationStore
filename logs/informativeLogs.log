@@ -1,15 +1,7 @@
-14:39:27.168 INFO  AUTOMATION - before all
-14:39:29.881 INFO  AUTOMATION - Navegando a la pagina Store
-14:39:33.622 INFO  AUTOMATION - Haciendo click en inicio sesion
-14:39:34.255 INFO  AUTOMATION - Haciendo click en Crear Cuenta
-14:39:34.940 INFO  AUTOMATION - Completando el Formulario
-14:39:34.941 INFO  AUTOMATION - Dando click en tratamiento Sr o Sra 
-14:39:35.077 INFO  AUTOMATION - Escribiendo el nombre del usuario
-14:39:35.180 INFO  AUTOMATION - Escribiendo el apellido del usuario
-14:39:35.262 INFO  AUTOMATION - Escribiendo el email del usuario
-14:39:35.364 INFO  AUTOMATION - Escribiendo la contrasena del usuario
-14:39:35.506 INFO  AUTOMATION - Escribiendo la fecha de nacimiento del usuario
-14:39:35.635 INFO  AUTOMATION - Haciendo click en terminos y condiciones - Privacidad
-14:39:36.081 INFO  AUTOMATION - Haciendo click en el boton de guardar Registro
-14:39:36.715 INFO  AUTOMATION - Validando usuario logeado
-14:39:40.222 INFO  AUTOMATION - after all
+22:34:10.095 INFO  AUTOMATION - before all
+22:34:12.608 INFO  AUTOMATION - Navegando a la pagina Store
+22:35:24.234 INFO  AUTOMATION - Haciendo click en inicio sesion
+22:35:26.191 INFO  AUTOMATION - Ingresando credenciales del usuario
+22:35:30.365 INFO  AUTOMATION - Validando usuario logeado
+22:35:30.583 INFO  AUTOMATION - Validando que se redirige al catalogo de productos destacados
+22:35:33.932 INFO  AUTOMATION - after all

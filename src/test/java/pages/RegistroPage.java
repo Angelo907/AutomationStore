@@ -28,8 +28,7 @@ public class RegistroPage extends BasePage {
     }
     public void clickCrearCuenta() {
         Logs.info("Haciendo click en Crear Cuenta");
-        waitForClickable(crearCuenta);
-        find(crearCuenta).click();
+        click(crearCuenta);
     }
 
 
@@ -37,33 +36,31 @@ public class RegistroPage extends BasePage {
         Logs.info("Completando el Formulario");
 
         Logs.info("Dando click en tratamiento Sr o Sra ");
-        find(radioBtnGenero).click();
+        click(radioBtnGenero);
 
         Logs.info("Escribiendo el nombre del usuario");
-        find(inputNombre).sendKeys(nombre);
+        type(inputNombre, nombre);
 
         Logs.info("Escribiendo el apellido del usuario");
-        find(inputApellido).sendKeys(apellido);
+        type(inputApellido,apellido);
 
         Logs.info("Escribiendo el email del usuario");
-        find(inputCorreo).sendKeys(email);
+        type(inputCorreo,email);
 
         Logs.info("Escribiendo la contrasena del usuario");
-        find(inputContrasena).sendKeys(contrasena);
+        type(inputContrasena, contrasena);
 
         Logs.info("Escribiendo la fecha de nacimiento del usuario");
-        find(inputFechaNacimiento).sendKeys(fechaNacimiento);
+        type(inputFechaNacimiento,fechaNacimiento);
 
         Logs.info("Haciendo click en terminos y condiciones - Privacidad");
-        findAll(checkboxes).forEach(WebElement::click);
+        //findAll(checkboxes).forEach(WebElement::click);
+        click(checkboxes);
     }
 
     public void clickGuardarRegistro() {
         Logs.info("Haciendo click en el boton de guardar Registro");
-        waitForClickable(buttonGuardar);
-        find(buttonGuardar).click();
-
-
+        click(buttonGuardar);
     }
 
 
